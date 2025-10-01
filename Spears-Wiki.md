@@ -7,6 +7,7 @@ _All of these features are based on what we currently know of the Spears_
 
 ## Attributes
 Spear has 1 extra block of reach, but has a 1 second cooldown on every hit.
+
 It also has the same damage as its sword equivalent.
 
 
@@ -28,4 +29,5 @@ Spears have two attacks:
 
 > Holding the spear up for more than a few seconds makes you tired and the spear drops down, stopping the charge attack.
 
-*
+> The time it gets for the spear to wear down depends on the material, better materials like netherite will weight more and stop faster!
+
